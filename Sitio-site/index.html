@@ -61,6 +61,7 @@
     <a href="#eventos">Eventos</a>
     <a href="#espacos">Espaços</a>
     <a href="#sobre">Sobre</a>
+    <a href="#" data-tour>Tour ✦</a>
     <a href="#agendar" class="botao botao-pequeno">Agendar visita</a>
   </nav>
 </header>
@@ -219,6 +220,7 @@
 <script src="js/agenda.js?v=20261120b"></script>
 <script src="js/modal.js?v=20261120b"></script>
 <script src="js/envio.js?v=20261120b"></script>
+<script src="js/tour.js?v=20261124"></script>
 <script>Agenda.montar({ cal: document.getElementById('calendario'), lista: document.getElementById('agenda-lista'),
   botao: 'Fazer pré-inscrição',
   aoEscolher: e => { location.href = (e.cat === 'curso' ? 'cursos.html?evento=' + encodeURIComponent(e.id) + '#inscricao' : 'eventos.html?evento=' + encodeURIComponent(e.id) + '#presenca'); }

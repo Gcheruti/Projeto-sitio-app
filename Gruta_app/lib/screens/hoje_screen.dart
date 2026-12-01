@@ -38,7 +38,7 @@ class HojeScreen extends StatelessWidget {
                   GrutaMedidas.margem, 12, GrutaMedidas.margem, 32),
               children: [
                 Row(children: [
-                  Text('Gruta', style: GrutaTema.titulo(30)),
+                  Text('A Gruta', style: GrutaTema.titulo(30)),
                   const Spacer(),
                   KeyedSubtree(
                       key: TutorialAlvos.avisos,

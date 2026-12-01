@@ -1,5 +1,5 @@
 name: gruta_app
-description: "Gruta: cursos diários de bruxaria, ocultismo e saberes das plantas"
+description: "A Gruta: cursos diários de bruxaria, ocultismo e saberes das plantas"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev

@@ -82,7 +82,7 @@
   function topo(atual) {
     var marca = C.logo ? '<img src="' + esc(C.logo) + '" alt="">' : LUA;
     var links = [['loja.html', 'Ver tudo', 'loja'], ['personalizar.html', 'Personalizados ✨'], ['loja.html?categoria=camisetas', 'Camisetas'], ['loja.html?categoria=blusas', 'Blusas'],
-      ['loja.html?categoria=velas-aromaticas', 'Velas'], ['loja.html?categoria=incensos', 'Incensos'], ['loja.html?categoria=cristais', 'Cristais'],
+      ['loja.html?categoria=velas-aromaticas', 'Velas'], ['loja.html?categoria=incensos', 'Incensos'], ['loja.html?categoria=cristais', 'Cristais'], ['loja.html?categoria=taro-oraculos', 'Tarô'],
       ['loja.html?categoria=canecas', 'Canecas'], ['loja.html?categoria=estatuas', 'Estátuas'], ['loja.html?categoria=colares', 'Colares'], ['loja.html?ofertas=1', 'Ofertas']];
     var cat = param('categoria'), url = location.pathname.split('/').pop() + location.search;
     return '<div class="faixa">' + esc(textoFaixa()) + '</div>' +

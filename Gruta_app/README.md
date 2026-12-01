@@ -1,4 +1,4 @@
-# Gruta
+# A Gruta
 
 App de cursos em vídeo curtos, no estilo "ofensiva" do Duolingo: todo dia uma
 aula nova de uns 5 minutos sobre bruxaria, ocultismo, tarô, angelologia,

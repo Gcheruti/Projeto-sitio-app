@@ -72,7 +72,7 @@ class _GrutaAppState extends State<GrutaApp> with WidgetsBindingObserver {
     final tema = GrutaTema.construir();
     return MaterialApp(
       key: ValueKey(_geracao),
-      title: AppConfig.modoAdm ? 'Gruta · Administração' : 'Gruta',
+      title: AppConfig.modoAdm ? 'A Gruta · Administração' : 'A Gruta',
       debugShowCheckedModeBanner: false,
       theme: tema,
       locale: const Locale('pt', 'BR'),

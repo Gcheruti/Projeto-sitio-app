@@ -1,11 +1,11 @@
 {
-    "name": "Gruta",
-    "short_name": "Gruta",
+    "name": "A Gruta",
+    "short_name": "A Gruta",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#120E0B",
     "theme_color": "#120E0B",
-    "description": "Gruta: cursos diários de bruxaria, ocultismo e saberes das plantas",
+    "description": "A Gruta: cursos diários de bruxaria, ocultismo e saberes das plantas",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

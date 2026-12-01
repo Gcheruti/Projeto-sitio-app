@@ -221,7 +221,7 @@ class PerfilScreen extends StatelessWidget {
               ),
               const SizedBox(height: 24),
               Center(
-                child: Text('Gruta · versão 1.0.0',
+                child: Text('A Gruta · versão 1.0.0',
                     style: TextStyle(
                         color: GrutaCores.textoApagado, fontSize: 12)),
               ),

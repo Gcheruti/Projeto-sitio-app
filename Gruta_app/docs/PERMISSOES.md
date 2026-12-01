@@ -35,7 +35,7 @@ nem rastreamento. Quanto menos permissões, mais fácil passar na revisão das l
 
 | Arquivo | O que mudou |
 |---|---|
-| `Info.plist` | Nome "Gruta"; esquema de link `gruta://`; `ITSAppUsesNonExemptEncryption = false` (o app só usa HTTPS comum; evita a pergunta de criptografia a cada envio); só retrato no iPhone. |
+| `Info.plist` | Nome "A Gruta"; esquema de link `gruta://`; `ITSAppUsesNonExemptEncryption = false` (o app só usa HTTPS comum; evita a pergunta de criptografia a cada envio); só retrato no iPhone. |
 | `PrivacyInfo.xcprivacy` | **Manifesto de privacidade** (obrigatório desde 2024). Declara: e-mail, nome, ID do usuário, aulas assistidas e anotações, todos só para o funcionamento do app, sem rastreamento. Também declara o uso de `UserDefaults` (preferências salvas). Já está incluído no projeto do Xcode. |
 | `AppDelegate.swift` | Liga as notificações locais (mostrar o aviso mesmo com o app aberto e permitir o toque no aviso). |
 | `Runner.xcodeproj` | Bundle ID `com.tocadoscoelhos.gruta`; iOS mínimo 15. |
@@ -50,7 +50,7 @@ bater com o `PrivacyInfo.xcprivacy`: Contact Info (e-mail, nome), Identifiers
 | Arquivo | O que mudou |
 |---|---|
 | `build.gradle.kts` | Pacote `com.tocadoscoelhos.gruta`; `minSdk 24` (Android 7); `targetSdk 36`; desugaring (exigido pelo pacote de notificações). |
-| `src/main/AndroidManifest.xml` | Nome "Gruta"; as 3 permissões acima; link `gruta://entrar`; receptores que reagendam os lembretes. |
+| `src/main/AndroidManifest.xml` | Nome "A Gruta"; as 3 permissões acima; link `gruta://entrar`; receptores que reagendam os lembretes. |
 | `res/.../launch_background.xml`, `styles.xml` | Tela de abertura escura (sem o flash branco). |
 
 **Atenção ao `INTERNET`:** o Flutter coloca essa permissão só no modo debug.

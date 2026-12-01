@@ -114,10 +114,10 @@ class _EntrarScreenState extends State<EntrarScreen> {
             children: [
               const Center(child: Vela(acesa: true, tamanho: 84)),
               const SizedBox(height: 14),
-              Center(child: Text('Gruta', style: GrutaTema.titulo(48))),
+              Center(child: Text('A Gruta', style: GrutaTema.titulo(48))),
               const SizedBox(height: 2),
               Center(
-                child: Text('Escola de saberes antigos',
+                child: Text('Academia de saberes antigos',
                     style: TextStyle(color: GrutaCores.textoSuave)),
               ),
               const SizedBox(height: 28),
